@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rental System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<header>
+    <h1>Car Rental System</h1>
+    <nav>
+        <ul>
+            <li><a href="#" id="nav-home">Home</a></li>
+            <li><a href="#" id="nav-profile">My Profile</a></li>
+            <li><a href="#" id="nav-admin">Admin</a></li>
+            <li id="auth-buttons">
+                <button id="btn-login" class="auth-btn">Login</button>
+                <button id="btn-register" class="auth-btn">Register</button>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <div id="auth-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="auth-forms">
+                <!-- Формы будут добавляться сюда динамически -->
+            </div>
+        </div>
+    </div>
+
+    <section id="home-section">
+        <h2>Available Cars</h2>
+        <div id="car-list" class="car-list"></div>
+    </section>
+
+    <section id="profile-section" class="hidden">
+        <div id="profile-content"></div>
+    </section>
+
+    <section id="admin-section" class="hidden">
+        <div id="admin-content"></div>
+    </section>
+</main>
+
+<script type="module" src="App.js"></script>
+</body>
+</html>

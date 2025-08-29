@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Система оренди авто</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<header>
+    <h1>Система оренди авто</h1>
+    <nav>
+        <ul>
+            <li><a href="#" id="nav-home">Головна</a></li>
+            <li><a href="#" id="nav-profile">Мій профіль</a></li>
+            <li><a href="#" id="nav-admin">Адмін</a></li>
+            <li id="auth-buttons">
+                <button id="btn-login" class="auth-btn">Увійти</button>
+                <button id="btn-register" class="auth-btn">Зареєструватися</button>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <!-- Форми авторизації тут -->
+    <div id="auth-forms" class="hidden">
+        <div id="login-form" class="auth-form">
+            <h2>Вхід</h2>
+            <form>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Пароль:</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit">Увійти</button>
+                <p>Немає облікового запису? <a href="#" id="show-register">Зареєструватися</a></p>
+            </form>
+        </div>
+
+        <div id="register-form" class="auth-form hidden">
+            <h2>Реєстрація</h2>
+            <form>
+                <div class="form-group">
+                    <label for="reg-name">Ім’я:</label>
+                    <input type="text" id="reg-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-email">Email:</label>
+                    <input type="email" id="reg-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-password">Пароль:</label>
+                    <input type="password" id="reg-password" required>
+                </div>
+                <button type="submit">Зареєструватися</button>
+                <p>Вже є обліковий запис? <a href="#" id="show-login">Увійти</a></p>
+            </form>
+        </div>
+    </div>
+
+    <section id="home-section">
+        <h2>Доступні автомобілі</h2>
+        <div id="car-list" class="car-list"></div>
+    </section>
+
+    <section id="profile-section" class="hidden">
+        <div id="profile-content"></div>
+    </section>
+
+    <section id="admin-section" class="hidden">
+        <div id="admin-content"></div>
+    </section>
+</main>
+
+<script type="module" src="App.js"></script>
+</body>
+</html>
